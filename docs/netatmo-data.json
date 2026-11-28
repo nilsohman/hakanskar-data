@@ -1,9 +1,9 @@
 {
-  "updated": "2026-11-28T16:49:23.165495+00:00",
-  "indoor_temp": 1.5,
-  "indoor_time": 1795884158,
-  "outdoor_temp": -0.5,
-  "outdoor_time": 1795884107,
+  "updated": "2026-11-28T22:44:37.639494+00:00",
+  "indoor_temp": 1.4,
+  "indoor_time": 1795905362,
+  "outdoor_temp": -2.2,
+  "outdoor_time": 1795905330,
   "rain_30d": [
     {
       "date": "2026-10-30",
